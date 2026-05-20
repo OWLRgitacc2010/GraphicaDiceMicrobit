@@ -1,0 +1,79 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="`~cJo(S:aOp:ovx2G7Mi">number</variable><variable id="(.TcQD0hcG@IM!_AVbSv">time</variable></variables><block type="device_gesture_event" id="Hen/lc/::T}V.{DRhZJ4" x="141" y="-598"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_clear_display" id="@%Lc8thq,Z]W+uee.byj"><next><block type="variables_set" id="%!fwC`SiWdrxpRR2-tjW"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field><value name="VALUE"><shadow type="math_number" id="/lix/_KNB[;cXwK~R_~G"><field name="NUM">100</field></shadow></value><next><block type="device_show_leds" id="3?5r[]FbI}^{O]PDC-*]"><field name="LEDS">`
+        . . # . . 
+        . . . . . 
+        # . . . # 
+        . . . . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="#]KfWtfz@hK*w0h+U:CG"><value name="pause"><shadow type="timePicker" id="aiEpqjzU7.08rHDp,7U["><field name="ms">100</field></shadow><block type="variables_get" id="On(e%iWmxiBtJ`O|I,0#"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="#G[ol}TF2djm4[V6*q^{"><field name="LEDS">`
+        . . # # . 
+        # . . . . 
+        # . . . # 
+        . . . . # 
+        . # # . .
+        `</field><next><block type="device_pause" id="`vj67nSj9f$;J!)hJ2k2"><value name="pause"><shadow type="timePicker" id="Z{_+D{sxIuaq3Z/F+hLQ"><field name="ms">100</field></shadow><block type="variables_get" id="nUp.H#;[GKGX_PF`.!bw"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="DuD8f;|%_`|~0fl1?y$+"><field name="LEDS">`
+        # . # # # 
+        # . . . . 
+        # . . . # 
+        . . . . # 
+        # # # . #
+        `</field><next><block type="device_pause" id="vg4D?UB*FnN%T4_tUL$/"><value name="pause"><shadow type="timePicker" id="}HOxNF:f@Y~bWh`G%{@J"><field name="ms">100</field></shadow><block type="variables_get" id="4}ZhLeu`TX]+nW%%_!(K"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="4XIBd=rsLkq`,Q^;d$;w"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="U6GH!r9:Gse3#RXD.Vgb"><value name="pause"><shadow type="timePicker" id="{gF!$c?$kQ38rPLF%B[i"><field name="ms">100</field></shadow><block type="variables_get" id="*;$qoqxu^2e0vB$gx#{d"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="^S,.;L9wMxo`bF.S}A_|"><field name="LEDS">`
+        # # # # # 
+        # . # . # 
+        # # . # # 
+        # . # . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="Scfp#av4qX.Bm7`BIYf{"><value name="pause"><shadow type="timePicker" id="Nf=;O0yv))20.CcDGnWt"><field name="ms">100</field></shadow><block type="variables_get" id="E%{:oKDE67Ejj(qlHcNf"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="84lsO#00HSc_|(z.rW(F"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # . # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_pause" id="f`~pY78a9DUC%sob;_LL"><value name="pause"><shadow type="timePicker" id="hrgci-k%l}C-e08pO~5R"><field name="ms">100</field></shadow><block type="variables_get" id="dH6iRR^v@,dPkqLNDpF#"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="device_show_leds" id="*bHY5sWT1w$iv-#ZwUu7"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_pause" id="%:I]e!Uk]x/`9]6(TlLN"><value name="pause"><shadow type="timePicker" id="clz3DRAQmQ^#j4R`xq9t"><field name="ms">100</field></shadow><block type="variables_get" id="t]xp`Lg[V9mYKlIBu:}{"><field name="VAR" id="(.TcQD0hcG@IM!_AVbSv">time</field></block></value><next><block type="variables_set" id="EjODK*nX5;!.)bS*.`0o"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field><value name="VALUE"><shadow type="math_number" id="m}o^RWt4m~5Pp5EZu?4;"><field name="NUM">0</field></shadow><block type="device_random" id="_C=4-^A)oqZo6bY,]srp"><value name="min"><shadow type="math_number" id="sQBOeW,mmM2fk5Kv,FbV"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="U!:69c/2MRreStWt-Ab!"><field name="NUM">6</field></shadow></value></block></value><next><block type="controls_if" id="/FfLShLo9o@?,$S_3?cU"><mutation elseif="4" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="`,ImHG_+=*tk[MuT5-83"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="+;IP8f:@6]b-YOLh5F0?"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="j}mX$p@1VPYZL2!ZYqG=" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="variables_get" id="i(X2aNVcZZF`FY`U=Xo~"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field></block></value><value name="B"><shadow type="math_number" id=":u~pcZ0E{YYaxx_f3RTC"><field name="NUM">1</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="@OpeyXPAxyd2%Z`D6*sN"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="QzPI]*i!6,b7V?o=.x,x"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="o*6nAd}YFgBeON?wLU^$"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="v{5P5d+z!.OPG2ECB%A{" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="variables_get" id="w#bDAE?6G}^1jAbKyPAp"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field></block></value><value name="B"><shadow type="math_number" id=":{@FSa.Z[P3FSEen3uh6"><field name="NUM">2</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="L0`pbzqLa95f_@NzsM1~"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # . . . # 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><value name="IF2"><shadow type="logic_boolean" id="T6!?nA}R4hj;p1boQ5{S"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="GX.1,/m1|lPhVeR:G8B1"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="Z^M$$qPENM00R0l(i-QO" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="variables_get" id="kSvH!D(7ecodvry)uWRM"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field></block></value><value name="B"><shadow type="math_number" id="(1!f7.AqLI/2rHS}*HB#"><field name="NUM">3</field></shadow></value></block></value><statement name="DO2"><block type="device_show_leds" id=":9fdO;KB8B+I^CD=cN*x"><field name="LEDS">`
+        . . . . # 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        # . . . .
+        `</field></block></statement><value name="IF3"><shadow type="logic_boolean" id="+[BjhQY=nmulB-zD5eh,"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="!%Tq/k8/fCs.l%yy%TXR"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="QP5c2`WJmU)4inCq2In;" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="variables_get" id="*WIMGY=;Lntmx{jBhid3"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field></block></value><value name="B"><shadow type="math_number" id="e~1n-{Bi-_plpav2?wBw"><field name="NUM">4</field></shadow></value></block></value><statement name="DO3"><block type="device_show_leds" id="+Gr1Ws6Z`###X)lV?n$Y"><field name="LEDS">`
+        # . . . # 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        # . . . #
+        `</field></block></statement><value name="IF4"><shadow type="logic_boolean" id="ObRj:HaNI*wWGhQ8_LG{"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="mc#Hy)1qQbR-TG|(Rhd["><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="jib|azVxHnb?X`HiQ`Z@" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="variables_get" id="Y0za53y]++GX{JO[H5g*"><field name="VAR" id="`~cJo(S:aOp:ovx2G7Mi">number</field></block></value><value name="B"><shadow type="math_number" id="2M#a{YMkz$||8Ccc@JpA"><field name="NUM">5</field></shadow></value></block></value><statement name="DO4"><block type="device_show_leds" id="fjhd;#m~eX~{wzr.mMY1"><field name="LEDS">`
+        # . . . # 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        # . . . #
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="hPw@b{]ks$cY09HBK].S"><field name="LEDS">`
+        # . . . # 
+        . . . . . 
+        # . . . # 
+        . . . . . 
+        # . . . #
+        `</field></block></statement></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
